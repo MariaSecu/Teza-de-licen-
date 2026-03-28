@@ -1,0 +1,19 @@
+{
+  "name": "test.practic",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+  "posttest:report": "node generate-excel-report.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@playwright/test": "^1.49.1"
+  },
+  "devDependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
